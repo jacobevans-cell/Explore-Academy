@@ -1,4 +1,4 @@
-import { TEAM_DATA, TEAM_PAGE_LINKS } from './team-data.js?v=20261130-boys-season-end-dec2';
+import { TEAM_DATA, TEAM_PAGE_LINKS } from './team-data.js?v=20261201-stepping-stones-phoenix';
 
 const VOLLEYBALL_TEAM_IDS = ['jv-girls-volleyball','varsity-girls-volleyball','boys-volleyball'];
 const VOLLEYBALL_WORK_FRIDAYS = new Set([
