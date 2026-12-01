@@ -21,7 +21,7 @@
 <div class="toolbar"><div class="view-actions"><button class="view-btn active" data-view="list" type="button">☰ List</button><button class="view-btn" data-view="month" type="button">🗓 Monthly Calendar</button></div><div id="monthControls" class="month-actions hidden"><button id="prevMonth" class="btn btn-secondary" type="button">←</button><div id="monthTitle" class="month-title"></div><button id="nextMonth" class="btn btn-secondary" type="button">→</button></div></div>
 <section id="listView" class="calendar-section"><h2>🏆 Upcoming Games</h2><div id="gameList"></div></section><section id="monthView" class="calendar-section hidden"><div id="monthGrid" class="month-grid"></div><div class="calendar-legend"><span class="legend-chip"><span class="legend-swatch jv"></span>🏐 JV Girls</span><span class="legend-chip"><span class="legend-swatch varsity"></span>🏐 Varsity Girls</span><span class="legend-chip"><span class="legend-swatch boys"></span>🏐 Boys</span><span class="legend-chip"><span class="legend-swatch flag"></span>🏈 Co-ed Flag Football</span><span class="legend-chip"><span class="legend-swatch pink"></span>🎀 Pink Out</span></div></section>
 </main><script type="module">
-import { requireVerifiedUser, logout } from './js/auth.js';import { TEAM_DATA } from './teams/shared/team-data.js?v=20260911-specials2';
+import { requireVerifiedUser, logout } from './js/auth.js';import { TEAM_DATA } from './teams/shared/team-data.js?v=20261201-stepping-stones-phoenix';
 const esc=v=>String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\"/g,'&quot;').replace(/'/g,'&#039;');
 const ADMIN_BOYS_GAMES=[
   {date:'Oct 28',time:'4:00 PM',opponent:'Empower College Prep',location:'Away'},
@@ -30,7 +30,7 @@ const ADMIN_BOYS_GAMES=[
   {date:'Nov 10',time:'4:30 PM',opponent:'Academy of Math and Science Flower',location:'Away'},
   {date:'Nov 12',time:'4:30 PM',opponent:'ALA West Foothills Team 2',location:'Home',detail:'Required Non-Region'},
   {date:'Nov 24',time:'4:30 PM',opponent:'Hearn Academy',location:'Away'},
-  {date:'Dec 1',time:'4:45 PM',opponent:'Stepping Stones Academy',location:'Home'},
+  {date:'Dec 1',time:'4:45 PM',opponent:'Stepping Stones Academy',location:'Home',address:'35812 N. 7th Street, Phoenix, AZ 85086'},
   {date:'Dec 2',time:'4:00 PM',opponent:'Liberty Traditional School',location:'Home',detail:'Only Home Game • Unofficial Scrimmage'},
 ]
 const teams=Object.values(TEAM_DATA).map(t=>t.id==='boys-volleyball'?{...t,games:ADMIN_BOYS_GAMES}:t),YEAR=2026;
