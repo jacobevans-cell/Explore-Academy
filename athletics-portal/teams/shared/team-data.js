@@ -210,7 +210,7 @@ export const TEAM_DATA = {
       { date: 'Nov 10', time: '4:30 PM', opponent: 'Academy of Math and Science Flower', location: 'Away', address: 'Academy of Math and Science Glendale Gym', drive: 'Live route', leave: 'TBA', arrival: '4:00 PM', detail: '✅ CONFIRMED • Glendale hosting due to lack of facility' },
       { date: 'Nov 12', time: '4:30 PM', opponent: 'ALA West Foothills Team 2', location: 'Home', address: 'Adams Traditional Academy JH Gym', drive: 'Live route', leave: 'TBA', arrival: '4:00 PM', detail: '✅ CONFIRMED • HOME GAME AT ADAMS • Required Non-Region • Does Not Count Toward Regional Standings' },
       { date: 'Nov 24', time: '4:30 PM', opponent: 'Hearn Academy', location: 'Away', address: 'Hearn Academy Gym', drive: 'Live route', leave: 'TBA', arrival: '4:00 PM', detail: '✅ CONFIRMED' },
-      { date: 'Dec 1', time: '4:45 PM', opponent: 'Stepping Stones Academy', location: 'Home', address: 'Stepping Stones Academy', drive: 'Live route', leave: 'TBA', arrival: '4:15 PM', detail: '✅ CONFIRMED' },
+      { date: 'Dec 1', time: '4:45 PM', opponent: 'Stepping Stones Academy', location: 'Home', venue: 'Stepping Stones Academy', address: '35812 N. 7th Street, Phoenix, AZ 85086', drive: 'Live route', leave: 'TBA', arrival: '4:15 PM', detail: '✅ CONFIRMED' },
       { date: 'Dec 2', time: '4:00 PM', opponent: 'Liberty Traditional School', location: 'Home', venue: 'Explore Academy Peoria', address: '17667 N 91st Ave, Peoria, AZ 85382', drive: 'On campus', leave: '—', arrival: '3:30 PM', detail: '🏠 ONLY HOME GAME • EAGLES HOME SPOTLIGHT • UNOFFICIAL SCRIMMAGE' },
     ],
     pendingGames: [],
